@@ -5,9 +5,9 @@
 cask "questpump" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.4.1"
-  sha256 arm:   "df4d45f295677383c7c1e0990f1d1f68c37f9efc442bf622ce52be2fac6c6fdc",
-         intel: "5b72c4c39226c705a36035fbd52fce695d6ecdabd97f5f30c77975c3afb574ec"
+  version "1.5.0"
+  sha256 arm:   "cfbfdc67445f0467b5efa9a51f0af73379a6928543d7b0065a7bd4d8765338a4",
+         intel: "6336703e4b9130b9e825350efef38c477a832864052fda7c89b2e046860c6a5f"
 
   url "https://github.com/Pluxia-GmbH/questpump/releases/download/helper-v#{version}/QuestPump_#{version}_#{arch}.dmg",
       verified: "github.com/Pluxia-GmbH/questpump/"
